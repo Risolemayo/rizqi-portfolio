@@ -6,12 +6,12 @@
 export type Lang = "en" | "id";
 
 export const CONTACT_LINKS = {
-  email: "mailto:emailanda@domain.com",
-  cv: "https://link-cv-pdf-anda.com",
-  whatsapp: "https://wa.me/628xxxxxxxxxx",
-  instagram: "https://instagram.com/usernameanda",
-  behance: "https://behance.net/usernameanda",
-  linkedin: "https://linkedin.com/in/usernameanda",
+  email: "mailto:rizqiaddy010@gmail.com",
+  cv: "https://drive.google.com/drive/u/0/folders/1IFDzwPUBPPWPKGfL7kR5j3w0G8SoO_R5",
+  whatsapp: "https://wa.me/6288220690751",
+  instagram: "https://instagram.com/rzqiaddy",
+  behance: "https://behance.net/rizqi-addy",
+  linkedin: "https://linkedin.com/in/rizqi-addy",
 };
 
 export const TRANSLATIONS = {
