@@ -4,8 +4,8 @@ import { ContactSection } from "@/components/portfolio/ContactSection";
 import { Hero } from "@/components/portfolio/Hero";
 import { SiteHeader } from "@/components/portfolio/SiteHeader";
 import { WorksSection } from "@/components/portfolio/WorksSection";
-import { projects } from "@/data/projects";
-import { contactLinks } from "@/data/site";
+import { PROJECTS } from "@/data/projects";
+import { LanguageProvider } from "@/hooks/use-language";
 
 const title = "Rizqi Addy Wicaksono — Graphic & Social Media Designer";
 const description =
@@ -29,13 +29,15 @@ export const Route = createFileRoute("/")({
 
 function Index() {
   return (
-    <div className="min-h-screen bg-background text-ink">
-      <SiteHeader />
-      <main>
-        <Hero />
-        <WorksSection projects={projects} />
-      </main>
-      <ContactSection links={contactLinks} />
-    </div>
+    <LanguageProvider>
+      <div className="min-h-screen bg-background text-ink">
+        <SiteHeader />
+        <main>
+          <Hero />
+          <WorksSection projects={PROJECTS} />
+        </main>
+        <ContactSection />
+      </div>
+    </LanguageProvider>
   );
 }

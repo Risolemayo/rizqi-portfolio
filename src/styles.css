@@ -43,6 +43,8 @@
   --color-hairline: var(--border-subtle);
   --color-accent-fill: var(--accent-primary);
   --color-accent-text: var(--accent-text);
+  --color-overlay: var(--overlay-bg);
+  --color-overlay-ink: var(--overlay-text);
   --radius-sm: calc(var(--radius) - 4px);
   --radius-md: calc(var(--radius) - 2px);
   --radius-lg: var(--radius);
@@ -88,7 +90,7 @@
 :root {
   /*
    * Portfolio design tokens (v1, light).
-   * Every colour in the site resolves to one of these seven values, so a
+   * Every colour in the site resolves to one of these values, so a
    * future dark mode only needs to override this block.
    */
   --bg-primary: #fdffed; /* main background */
@@ -98,6 +100,8 @@
   --border-subtle: #dfdbc8; /* 1px dividers */
   --accent-primary: #34c759; /* status dot, active badges, CTA fills (dark text only) */
   --accent-text: #157a33; /* accessible green for inline links and active tabs */
+  --overlay-bg: rgb(0 0 0 / 0.9); /* image lightbox backdrop */
+  --overlay-text: #fdffed; /* captions and controls on the lightbox backdrop */
 
   /* Component-library variables, all derived from the tokens above. */
   --radius: 2px;

@@ -1,7 +1,7 @@
-import { site } from "@/data/site";
+import { useLanguage } from "@/hooks/use-language";
 
 export function Hero() {
-  const { hero } = site;
+  const { hero } = useLanguage().t;
 
   return (
     <section id="top" className="border-b border-hairline">

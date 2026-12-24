@@ -33,3 +33,5 @@ use the editor.
 
 - Design tokens live only in the `:root` block of `src/styles.css` (`--bg-primary`, `--text-primary`, ...); components use the Tailwind names mapped from them (`bg-surface`, `text-ink`, `border-hairline`, ...), never raw colours. Why: a later dark mode must only override that block.
 - Copy, links and projects live in `src/data/*`; components in `src/components/portfolio/*` take them as props or imports and hold no content. Why: content and bilingual text get wired without touching layout.
+- `src/data/translations.ts` and `src/data/projects.ts` are a fixed contract (file names, export names, keys): never rename, add or remove keys; any extra string or constant goes in `src/data/site.ts`. Why: the owner pastes final content over those two files wholesale.
+- The active language comes from `useLanguage()` (`src/hooks/use-language.tsx`); no i18n or animation library. Why: the owner asked for a dependency-free client-side toggle.
