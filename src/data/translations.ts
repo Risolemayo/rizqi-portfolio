@@ -5,18 +5,13 @@
 
 export type Lang = "en" | "id";
 
-/**
- * Contact addresses. Leave a value empty until it is known; its button then stays in place.
- * email: an address (or a full mailto: link). whatsapp: a number with country code (or a full link).
- * cv, instagram, behance, linkedin: full URLs (a CV in public/ is "/cv.pdf").
- */
 export const CONTACT_LINKS = {
-  email: "",
-  cv: "",
-  whatsapp: "",
-  instagram: "",
-  behance: "",
-  linkedin: "",
+  email: "mailto:emailanda@domain.com",
+  cv: "https://link-cv-pdf-anda.com",
+  whatsapp: "https://wa.me/628xxxxxxxxxx",
+  instagram: "https://instagram.com/usernameanda",
+  behance: "https://behance.net/usernameanda",
+  linkedin: "https://linkedin.com/in/usernameanda",
 };
 
 export const TRANSLATIONS = {
@@ -24,46 +19,46 @@ export const TRANSLATIONS = {
     nav: {
       work: "Work",
       contact: "Contact",
-      cta: "Get in Touch",
+      cta: "Let's Talk",
     },
     hero: {
-      eyebrow: "Portfolio 2026 · Graphic & Social Media Designer",
+      eyebrow: "PORTFOLIO 2026 · GRAPHIC & SOCIAL MEDIA DESIGNER",
       availability: "Open to opportunities",
       headline: "Designed to Look Right, Built to Work.",
       subheadline:
-        "I design brand visuals and social content that stay consistent across every post and format — clear systems first, then the details that make people stop scrolling.",
+        "Selected case studies in brand systems, social media campaigns, and cohesive multi-format collateral.",
     },
     works: {
       sectionTitle: "Curated Works",
       roleLabel: "Role",
       outcomeLabel: "Outcome",
-      viewCaseStudy: "View Case Study",
+      viewCaseStudy: "Inspect Case Study",
     },
     modal: {
       close: "Close",
       tabFinal: "Final Output",
       tabProcess: "Design Process",
-      clientLabel: "Client",
+      clientLabel: "Client / Program",
       roleLabel: "Role",
-      scopeLabel: "Scope",
-      summaryHeading: "Summary",
-      processHeading: "Process",
-      deliverablesHeading: "Final Deliverables",
-      zoomHint: "Click an image to zoom",
+      scopeLabel: "Team & Timeline",
+      summaryHeading: "Overview",
+      processHeading: "Design Process",
+      deliverablesHeading: "Final Deliverables & Outcome",
+      zoomHint: "Click any visual to inspect in high resolution",
     },
     footer: {
-      eyebrow: "Contact",
-      headline: "Have a role or project in mind?",
-      subcopy: "Open to new opportunities and collaborations. Reach out and let's talk.",
+      eyebrow: "HAVE A ROLE OR PROJECT IN MIND?",
+      headline: "Reach out and let's talk.",
+      subcopy: "Open to new opportunities and collaborations.",
       links: {
         email: "Email",
-        cv: "CV",
+        cv: "CV / Resume",
         whatsapp: "WhatsApp",
         instagram: "Instagram",
         behance: "Behance",
         linkedin: "LinkedIn",
       },
-      copyright: "All rights reserved.",
+      copyright: "© 2026 Rizqi Addy Wicaksono",
     },
   },
   id: {
@@ -73,14 +68,14 @@ export const TRANSLATIONS = {
       cta: "Hubungi Saya",
     },
     hero: {
-      eyebrow: "Portofolio 2026 · Desainer Grafis & Media Sosial",
+      eyebrow: "PORTOFOLIO 2026 · GRAPHIC & SOCIAL MEDIA DESIGNER",
       availability: "Terbuka untuk peluang baru",
-      headline: "Dirancang Tampil Tepat, Dibangun untuk Bekerja.",
+      headline: "Tepat Secara Visual, Efektif Secara Fungsi.",
       subheadline:
-        "Saya merancang visual brand dan konten media sosial yang konsisten di setiap unggahan dan format — sistem yang jelas lebih dulu, lalu detail yang membuat orang berhenti menggulir.",
+        "Studi kasus terpilih seputar sistem visual merek, kampanye media sosial, dan desain kolateral lintas format.",
     },
     works: {
-      sectionTitle: "Karya Pilihan",
+      sectionTitle: "Karya Terpilih",
       roleLabel: "Peran",
       outcomeLabel: "Hasil",
       viewCaseStudy: "Lihat Studi Kasus",
@@ -89,27 +84,27 @@ export const TRANSLATIONS = {
       close: "Tutup",
       tabFinal: "Hasil Akhir",
       tabProcess: "Proses Desain",
-      clientLabel: "Klien",
+      clientLabel: "Klien / Program",
       roleLabel: "Peran",
-      scopeLabel: "Lingkup",
+      scopeLabel: "Tim & Durasi",
       summaryHeading: "Ringkasan",
-      processHeading: "Proses",
-      deliverablesHeading: "Hasil Kerja Akhir",
-      zoomHint: "Klik gambar untuk memperbesar",
+      processHeading: "Proses Desain",
+      deliverablesHeading: "Hasil Akhir & Dampak",
+      zoomHint: "Klik gambar mana saja untuk memperbesar detail",
     },
     footer: {
-      eyebrow: "Kontak",
-      headline: "Punya posisi atau proyek yang cocok?",
-      subcopy: "Terbuka untuk peluang dan kolaborasi baru. Hubungi saya, mari berbincang.",
+      eyebrow: "PUNYA PERAN ATAU PROYEK YANG COCOK?",
+      headline: "Mari berdiskusi.",
+      subcopy: "Terbuka untuk peluang kerja maupun kolaborasi proyek.",
       links: {
         email: "Email",
-        cv: "CV",
+        cv: "CV / Resume",
         whatsapp: "WhatsApp",
         instagram: "Instagram",
         behance: "Behance",
         linkedin: "LinkedIn",
       },
-      copyright: "Hak cipta dilindungi.",
+      copyright: "© 2026 Rizqi Addy Wicaksono",
     },
   },
-};
+} as const;
