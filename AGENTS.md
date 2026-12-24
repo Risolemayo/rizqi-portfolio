@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+
+- Design tokens live only in the `:root` block of `src/styles.css` (`--bg-primary`, `--text-primary`, ...); components use the Tailwind names mapped from them (`bg-surface`, `text-ink`, `border-hairline`, ...), never raw colours. Why: a later dark mode must only override that block.
+- Copy, links and projects live in `src/data/*`; components in `src/components/portfolio/*` take them as props or imports and hold no content. Why: content and bilingual text get wired without touching layout.
